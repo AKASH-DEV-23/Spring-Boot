@@ -1,0 +1,26 @@
+<hibernate-configuration>
+    <session-factory>
+        <!-- Supabase PostgreSQL Connection -->
+        <property name="hibernate.connection.driver_class">org.postgresql.Driver</property>
+        <property name="hibernate.connection.url">
+            jdbc:postgresql://db.tjxaldsmnvaydfeopuaa.supabase.co:5432/postgres?sslmode=require
+        </property>
+        <property name="hibernate.connection.username">postgres</property>
+        <property name="hibernate.connection.password">WoPHc28GMyr6PcxK</property>
+
+        <!-- Hibernate Properties -->
+        <property name="hibernate.dialect">org.hibernate.dialect.PostgreSQLDialect</property>
+        <property name="hibernate.hbm2ddl.auto">update</property>
+        <property name="hibernate.show_sql">true</property>
+        <property name="hibernate.format_sql">true</property>
+
+        <mapping class="com.spring.boot.hibernate.entity.Student"/>
+        <mapping class="com.spring.boot.hibernate.entity.Person"/>
+        <mapping class="com.spring.boot.hibernate.entity.Passport"/>
+        <mapping class="com.spring.boot.hibernate.entity.Department"/>
+        <mapping class="com.spring.boot.hibernate.entity.Employee"/>
+        <mapping class="com.spring.boot.hibernate.entity.Alien"/>
+        <mapping class="com.spring.boot.hibernate.entity.Course"/>
+
+    </session-factory>
+</hibernate-configuration>
